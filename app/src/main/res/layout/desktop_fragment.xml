@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="48dp"
+    android:clipChildren="false"
+    android:clipToOutline="false"
+    android:clipToPadding="false"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:id="@+id/top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clipChildren="false"
+        android:clipToOutline="false"
+        android:clipToPadding="false"
+        android:gravity="center|end"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:textSize="20sp"
+            android:id="@+id/date_time_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:paddingVertical="48dp"
+        android:id="@+id/app_bar"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:clipChildren="false"
+        android:clipToOutline="false"
+        android:clipToPadding="false"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@id/button_bar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/top_bar">
+
+        <cn.nm.launcher.demo.view.AppIconLayout
+            android:id="@+id/netflix"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:appLabelText="NETFLIX"
+            app:appIconSrc="@drawable/netflix"
+            app:containerBackgroundColor="#F000"
+            android:layout_weight="1" />
+        <Space
+            android:layout_width="16dp"
+            android:layout_height="0dp" />
+        <cn.nm.launcher.demo.view.AppIconLayout
+            android:id="@+id/youtubo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:appLabelText="YouTubo"
+            app:appIconSrc="@drawable/youtube"
+            app:containerBackgroundColor="#FF484070"
+            android:layout_weight="1" />
+        <Space
+            android:layout_width="16dp"
+            android:layout_height="0dp" />
+        <cn.nm.launcher.demo.view.AppIconLayout
+            android:id="@+id/google_play"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:appLabelText="Google Play"
+            app:appIconSrc="@drawable/google_play"
+            app:containerBackgroundColor="#F8E8"
+            android:layout_weight="1" />
+        <Space
+            android:layout_width="16dp"
+            android:layout_height="0dp" />
+        <cn.nm.launcher.demo.view.AppIconLayout
+            android:id="@+id/chrome"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:appLabelText="Chrome"
+            app:appIconSrc="@drawable/chrome"
+            app:containerBackgroundColor="#FF9048D0"
+            android:layout_weight="1" />
+
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/button_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clipChildren="false"
+        android:clipToOutline="false"
+        android:clipToPadding="false"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <cn.nm.launcher.demo.view.TabItemView
+            android:id="@+id/keystone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:clipChildren="false"
+            android:clipToOutline="false"
+            android:clipToPadding="false"
+            app:tabIcon="@drawable/apps"
+            app:tabText="Keystone" />
+
+        <Space
+            android:layout_width="16dp"
+            android:layout_height="0dp" />
+
+        <cn.nm.launcher.demo.view.TabItemView
+            android:id="@+id/miracast"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            app:tabIcon="@drawable/home_control"
+            app:tabText="Miracast" />
+
+        <Space
+            android:layout_width="16dp"
+            android:layout_height="0dp" />
+
+        <cn.nm.launcher.demo.view.TabItemView
+            android:id="@+id/signal_source"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            app:tabIcon="@drawable/signal_stream"
+            app:tabText="Signal Source" />
+
+        <Space
+            android:layout_width="16dp"
+            android:layout_height="0dp" />
+
+        <cn.nm.launcher.demo.view.TabItemView
+            android:id="@+id/my_apps"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            app:tabIcon="@drawable/shopping_bag"
+            app:tabText="My Apps" />
+
+        <Space
+            android:layout_width="16dp"
+            android:layout_height="0dp" />
+
+        <cn.nm.launcher.demo.view.TabItemView
+            android:id="@+id/Setting"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            app:tabIcon="@drawable/settings"
+            app:tabText="Setting" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="TabItemView">
+        <attr name="tabText" format="string" />
+        <attr name="tabIcon" format="reference" />
+    </declare-styleable>
+        <declare-styleable name="AppIconLayout">
+            <attr name="appLabelText" format="string" />
+            <attr name="appIconSrc" format="reference" />
+            <attr name="containerBackgroundColor" format="color" />
+        </declare-styleable>
+</resources>
